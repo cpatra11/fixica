@@ -1,0 +1,25 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "types": ["jest"],
+    "paths": {
+      "@/*": ["./*"],
+      "@server/*": [
+        "../cloudflare-workers-d1-hono-drizzle-better-auth-template/src/*"
+      ],
+      "~/*": [
+        "../cloudflare-workers-d1-hono-drizzle-better-auth-template/src/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "uniwind-types.d.ts",
+    "expo-env.d.ts",
+    "lingui.config.ts",
+    "types/server.d.ts"
+  ]
+}

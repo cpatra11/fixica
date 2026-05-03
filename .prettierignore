@@ -1,0 +1,21 @@
+.vscode
+.idea
+.husky
+
+# expo
+.expo
+app.json
+
+
+# asset
+assets/**/*.json
+
+# chore
+.cursorignore
+expo-env.d.ts
+uniwind-types.d.ts
+global.css
+locales
+.agents
+.claude
+AGENTS.md
